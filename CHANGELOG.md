@@ -1,5 +1,27 @@
 # Changelog
 
+## [19.2.0](https://github.com/webhippie/mygithub/compare/v19.1.0...v19.2.0) (2026-12-07)
+
+* automated release update [skip ci] ([034e67a](https://github.com/webhippie/mygithub/commit/034e67a050f5e4f6e722d054be4354d4c54ac5a5))
+* automated release update [skip ci] ([078a713](https://github.com/webhippie/mygithub/commit/078a713e98a6f4e4a8876fa3737f2c319378b6b7))
+
+### Dependencies
+
+* **minor:** update alpine docker tag to v3.25 ([39db949](https://github.com/webhippie/mygithub/commit/39db9492ab15a4ea626fcc0544ef0c75889fd6b6))
+* **mise:** update dependency cosign to v3.1.5 ([#360](https://github.com/webhippie/mygithub/issues/360)) ([e733a24](https://github.com/webhippie/mygithub/commit/e733a247093d1663e572b41dc32d995eb8409dff))
+* **mise:** update dependency cosign to v3.1.6 ([#361](https://github.com/webhippie/mygithub/issues/361)) ([cf44ead](https://github.com/webhippie/mygithub/commit/cf44ead9e5717afea3ad890079cac4f5c62106a4))
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.0 ([#363](https://github.com/webhippie/mygithub/issues/363)) ([0fb11d6](https://github.com/webhippie/mygithub/commit/0fb11d6a6d661a8b8b38b89062bb5c68e279caff))
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.2 ([#369](https://github.com/webhippie/mygithub/issues/369)) ([8085ff1](https://github.com/webhippie/mygithub/commit/8085ff151118ab0468310c38a67be01c72f0825d))
+* **mise:** update dependency goreleaser to v2.20.4 ([#367](https://github.com/webhippie/mygithub/issues/367)) ([8d4a747](https://github.com/webhippie/mygithub/commit/8d4a7478a78d701195add54e2ee78c495492bde9))
+* **mise:** update dependency goreleaser to v2.20.5 ([#371](https://github.com/webhippie/mygithub/issues/371)) ([1dcefdc](https://github.com/webhippie/mygithub/commit/1dcefdcc3ef3d483b03f0fc8a72efc316506c9de))
+* **mise:** update dependency hugo to v0.171.0 ([#364](https://github.com/webhippie/mygithub/issues/364)) ([7c3b536](https://github.com/webhippie/mygithub/commit/7c3b5368618e837ab689822d609a9db84b160ae1))
+* **mise:** update dependency hugo to v0.171.1 ([#370](https://github.com/webhippie/mygithub/issues/370)) ([6d08a35](https://github.com/webhippie/mygithub/commit/6d08a35f40aac088d01c86417436588c662f8294))
+* **mise:** update dependency hugo to v0.171.2 ([#372](https://github.com/webhippie/mygithub/issues/372)) ([e9d1569](https://github.com/webhippie/mygithub/commit/e9d1569ffa4e4894d0bd86bf89af76155c92c914))
+* **mise:** update dependency prek to v0.5.12 ([#362](https://github.com/webhippie/mygithub/issues/362)) ([642c774](https://github.com/webhippie/mygithub/commit/642c774639ed1ab5e79963c0d1eabf6e545131f7))
+* **mise:** update dependency prek to v0.6.0 ([#365](https://github.com/webhippie/mygithub/issues/365)) ([1eb6de8](https://github.com/webhippie/mygithub/commit/1eb6de8611596e636f8daf1e29968781328621d3))
+* **mise:** update dependency prek to v0.6.1 ([#373](https://github.com/webhippie/mygithub/issues/373)) ([1d15ffa](https://github.com/webhippie/mygithub/commit/1d15ffa6ab237c772314a52b6a5eb455f8f1f971))
+* **mise:** update dependency task to v3.55.0 ([#366](https://github.com/webhippie/mygithub/issues/366)) ([196fc6c](https://github.com/webhippie/mygithub/commit/196fc6c2efc292256b03e0e01a316e00bce15c2d))
+
 ## [19.1.0](https://github.com/webhippie/mygithub/compare/v19.0.4...v19.1.0) (2026-11-23)
 
 * automated release update [skip ci] ([781e46c](https://github.com/webhippie/mygithub/commit/781e46cc0020bd037e83c13b7ba87641c699356e))
