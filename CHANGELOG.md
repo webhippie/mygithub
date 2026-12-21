@@ -1,5 +1,23 @@
 # Changelog
 
+## [19.2.2](https://github.com/webhippie/mygithub/compare/v19.2.1...v19.2.2) (2026-12-21)
+
+* automated release update [skip ci] ([49dfee0](https://github.com/webhippie/mygithub/commit/49dfee0b479fa72c3c83119238b2c815713fd23e))
+
+### Bugfixes
+
+* **deps:** update docker digests ([#386](https://github.com/webhippie/mygithub/issues/386)) ([a0038b5](https://github.com/webhippie/mygithub/commit/a0038b5bec27f86a567ae7657ba68155bb498ea4))
+* **deps:** update docker digests ([#387](https://github.com/webhippie/mygithub/issues/387)) ([bc28dcf](https://github.com/webhippie/mygithub/commit/bc28dcf2788bcf2e6f87df8f1582045a20d32904))
+* **deps:** update golang:1.27.5-alpine docker digest to 8a75a68 ([#389](https://github.com/webhippie/mygithub/issues/389)) ([97877e8](https://github.com/webhippie/mygithub/commit/97877e879d4a5cecb1f63b016449e76fd70ba54a))
+
+### Dependencies
+
+* **mise:** update dependency cosign to v3.1.7 ([#390](https://github.com/webhippie/mygithub/issues/390)) ([81192d7](https://github.com/webhippie/mygithub/commit/81192d702ae7a56ac2fd7e45e4233c44b9d943df))
+* **mise:** update dependency github:sass/dart-sass to v2 ([#388](https://github.com/webhippie/mygithub/issues/388)) ([94e885d](https://github.com/webhippie/mygithub/commit/94e885d839894e1ae881b1d92bed5df66d8ea39a))
+* **mise:** update dependency github:sass/dart-sass to v2.2.0 ([#392](https://github.com/webhippie/mygithub/issues/392)) ([e7ae463](https://github.com/webhippie/mygithub/commit/e7ae4637e9fdeceae95f2712a10f3205ffdd140d))
+* **mise:** update dependency hugo to v0.172.4 ([#391](https://github.com/webhippie/mygithub/issues/391)) ([5ea9fcf](https://github.com/webhippie/mygithub/commit/5ea9fcffa646be9c5494afe6644b04eed8fdbf9e))
+* **mise:** update dependency prek to v0.6.2 ([#393](https://github.com/webhippie/mygithub/issues/393)) ([b1ccaa3](https://github.com/webhippie/mygithub/commit/b1ccaa387d8a94404c164f1e5798f4adb69d67b6))
+
 ## [19.2.1](https://github.com/webhippie/mygithub/compare/v19.2.0...v19.2.1) (2026-12-15)
 
 * automated release update [skip ci] ([e6f39e7](https://github.com/webhippie/mygithub/commit/e6f39e739d8e60f446672002505b6069093f43b3))
