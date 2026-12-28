@@ -1,5 +1,18 @@
 # Changelog
 
+## [20.0.0](https://github.com/webhippie/mygithub/compare/v19.2.2...v20.0.0) (2026-12-28)
+
+* automated release update [skip ci] ([4ab297c](https://github.com/webhippie/mygithub/commit/4ab297c5bc34e4592a24538d8fd9e5ef3c3ca49f))
+
+### Dependencies
+
+* **major:** update module github.com/google/go-github/v93 to v94 ([#397](https://github.com/webhippie/mygithub/issues/397)) ([0131e46](https://github.com/webhippie/mygithub/commit/0131e46d044f6ce2c4498caee4713b7c453902f5))
+* **mise:** update dependency github:sass/dart-sass to v2.3.0 ([#394](https://github.com/webhippie/mygithub/issues/394)) ([2af93f0](https://github.com/webhippie/mygithub/commit/2af93f05070f9813d6796909594f4a364e53316b))
+* **mise:** update dependency goreleaser to v2.20.7 ([#395](https://github.com/webhippie/mygithub/issues/395)) ([8e74f38](https://github.com/webhippie/mygithub/commit/8e74f382b0b793c5efe15aac485e3c0f4df67214))
+* **mise:** update dependency hugo to v0.173.0 ([#396](https://github.com/webhippie/mygithub/issues/396)) ([192317b](https://github.com/webhippie/mygithub/commit/192317bfe443cf245bc13df50d1c81346fc065ad))
+* **mise:** update dependency hugo to v0.173.1 ([#398](https://github.com/webhippie/mygithub/issues/398)) ([2289d15](https://github.com/webhippie/mygithub/commit/2289d15c3b8f348af10f8dbe05b8a3d182342adc))
+* **mise:** update dependency hugo to v0.173.2 ([#399](https://github.com/webhippie/mygithub/issues/399)) ([014252a](https://github.com/webhippie/mygithub/commit/014252a52ea0c9c89a0ea322e931ddef4775f16b))
+
 ## [19.2.2](https://github.com/webhippie/mygithub/compare/v19.2.1...v19.2.2) (2026-12-21)
 
 * automated release update [skip ci] ([49dfee0](https://github.com/webhippie/mygithub/commit/49dfee0b479fa72c3c83119238b2c815713fd23e))
